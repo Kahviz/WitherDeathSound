@@ -1,0 +1,8 @@
+name: WitherDeathSound
+version: '1.0'
+main: net.witherDeathSound.WitherDeathSound
+api-version: '1.21'
+authors:
+  - IGN: Kahviz_
+  - github: Kahviz_
+description: Plays the Wither spawn sound when a player dies
